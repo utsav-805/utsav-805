@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Utsav Lanjewar, Software Engineer. Linux, Kubernetes, CI/CD and test automation." />
+<img src="assets/banner.svg" width="100%" alt="Utsav Lanjewar, Software Engineer. Linux, Kubernetes, CI/CD and test automation." />
 
 I'm a software engineer at [Nudgebee](https://github.com/nudgebee/nudgebee), an open-source operations platform for cloud, SRE and DevOps teams. I set up Linux servers and agents, monitor workloads across AWS, GCP and Azure, and build the automated tests that check each release.
 
