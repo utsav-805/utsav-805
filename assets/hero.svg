@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
-  <title id="t">Utsav Lanjewar, Cloud and Infrastructure Engineer</title>
+  <title id="t">Utsav Lanjewar, Software Engineer</title>
   <desc id="d">A code push passes through tests and deploys to AWS, GCP and Azure.</desc>
   <style>
     text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
@@ -16,7 +16,7 @@
   <rect width="1200" height="400" rx="24" fill="#2b1b5a"/>
 
   <text x="64" y="164" font-size="64" font-weight="700" fill="#ffffff">Utsav Lanjewar</text>
-  <text x="66" y="220" font-size="31" fill="#ffb59e">Cloud &amp; Infrastructure Engineer</text>
+  <text x="66" y="220" font-size="31" fill="#ffb59e">Software Engineer</text>
   <text x="66" y="272" font-size="24" fill="#cfc6f2">Linux, Kubernetes, CI/CD and test automation</text>
 
   <path class="wire" d="M690 200 H900"/>

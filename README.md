@@ -1,10 +1,10 @@
-<img src="assets/hero.svg" width="100%" alt="Utsav Lanjewar, Cloud and Infrastructure Engineer. Linux, Kubernetes, CI/CD and test automation." />
+<img src="assets/hero.svg" width="100%" alt="Utsav Lanjewar, Software Engineer. Linux, Kubernetes, CI/CD and test automation." />
 
-I'm a cloud and infrastructure engineer at [Nudgebee](https://github.com/nudgebee/nudgebee), an open-source operations platform for cloud, SRE and DevOps teams. I set up Linux servers and agents, monitor workloads across AWS, GCP and Azure, and build the automated tests that check each release.
+I'm a software engineer at [Nudgebee](https://github.com/nudgebee/nudgebee), an open-source operations platform for cloud, SRE and DevOps teams. I set up Linux servers and agents, monitor workloads across AWS, GCP and Azure, and build the automated tests that check each release.
 
 When something breaks, I follow it through every service involved until I find the real cause.
 
-**[LinkedIn](https://www.linkedin.com/in/utsav-lanjewar-6365a7236/)** &nbsp;·&nbsp; **[Merged pull requests](https://github.com/nudgebee/nudgebee/pulls?q=is%3Apr+author%3Autsav-805+is%3Amerged)** &nbsp;·&nbsp; Pune, India
+**[LinkedIn](https://www.linkedin.com/in/utsav-lanjewar-6365a7236/)** &nbsp;·&nbsp; **[utsavlanjewar35@gmail.com](mailto:utsavlanjewar35@gmail.com)** &nbsp;·&nbsp; **[Merged pull requests](https://github.com/nudgebee/nudgebee/pulls?q=is%3Apr+author%3Autsav-805+is%3Amerged)** &nbsp;·&nbsp; Pune, India
 
 ## Skills
 
