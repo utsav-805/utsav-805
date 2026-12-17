@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+  <title id="t">Utsav Lanjewar, Cloud and Infrastructure Engineer</title>
+  <desc id="d">A code push passes through tests and deploys to AWS, GCP and Azure.</desc>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    .label { font-size: 22px; font-weight: 600; fill: #2b1b5a; text-anchor: middle; dominant-baseline: central; }
+    .wire { fill: none; stroke: #7d6bc4; stroke-width: 3; }
+    .flow { fill: none; stroke: #ff8a65; stroke-width: 5; stroke-linecap: round; stroke-dasharray: 26 1000; stroke-dashoffset: 26; animation: flow 4s linear infinite; }
+    .out { animation-name: out; }
+    .ok { animation: ok 4s linear infinite; }
+    @keyframes flow { 0% { stroke-dashoffset: 26; } 45%, 100% { stroke-dashoffset: -300; } }
+    @keyframes out { 0%, 42% { stroke-dashoffset: 26; } 80%, 100% { stroke-dashoffset: -240; } }
+    @keyframes ok { 0%, 62% { fill: #7d6bc4; } 70%, 94% { fill: #5fe3a1; } 100% { fill: #7d6bc4; } }
+    @media (prefers-reduced-motion: reduce) { .flow { display: none; } .ok { animation: none; fill: #5fe3a1; } }
+  </style>
+  <rect width="1200" height="400" rx="24" fill="#2b1b5a"/>
+
+  <text x="64" y="164" font-size="64" font-weight="700" fill="#ffffff">Utsav Lanjewar</text>
+  <text x="66" y="220" font-size="31" fill="#ffb59e">Cloud &amp; Infrastructure Engineer</text>
+  <text x="66" y="272" font-size="24" fill="#cfc6f2">Linux, Kubernetes, CI/CD and test automation</text>
+
+  <path class="wire" d="M690 200 H900"/>
+  <path class="wire" d="M900 200 C970 200 960 90 1030 90"/>
+  <path class="wire" d="M900 200 H1030"/>
+  <path class="wire" d="M900 200 C970 200 960 310 1030 310"/>
+  <path class="flow" d="M690 200 H900"/>
+  <path class="flow out" d="M900 200 C970 200 960 90 1030 90"/>
+  <path class="flow out" d="M900 200 H1030"/>
+  <path class="flow out" d="M900 200 C970 200 960 310 1030 310"/>
+
+  <rect x="650" y="172" width="100" height="56" rx="12" fill="#ffffff"/><text class="label" x="700" y="200">Push</text>
+  <rect x="820" y="172" width="100" height="56" rx="12" fill="#ffffff"/><text class="label" x="870" y="200">Test</text>
+  <g>
+    <rect x="1020" y="62" width="126" height="56" rx="12" fill="#ffffff"/><text class="label" x="1072" y="90">AWS</text><circle class="ok" cx="1122" cy="90" r="7"/>
+    <rect x="1020" y="172" width="126" height="56" rx="12" fill="#ffffff"/><text class="label" x="1072" y="200">GCP</text><circle class="ok" cx="1122" cy="200" r="7"/>
+    <rect x="1020" y="282" width="126" height="56" rx="12" fill="#ffffff"/><text class="label" x="1070" y="310">Azure</text><circle class="ok" cx="1126" cy="310" r="7"/>
+  </g>
+</svg>
