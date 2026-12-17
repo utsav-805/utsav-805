@@ -16,6 +16,7 @@ Nudgebee is an open-source agentic operations platform for cloud, SRE and DevOps
 ## Projects
 
 - **[Car Price Prediction](https://github.com/utsav-805/Car-Price-Prediction)**: a Flask web app that estimates a used car's price with a random forest model (R² of 0.91 on held-out data).
+- **[Credit Card Fraud Detection](https://github.com/utsav-805/Credit-Card-Fraud-Detection-using-Machine-Learning-)**: a Flask web app that flags fraudulent card transactions. On held-out data it caught 72 of 95 frauds with 6 false alarms.
 
 ## Tools I use
 
